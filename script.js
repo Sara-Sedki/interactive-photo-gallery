@@ -19,3 +19,15 @@ function unDo() {
     document.getElementById("image").innerHTML =
         "Hover over an image below to display here.";
 }
+
+function addTabFocus() {
+    console.log("Adding tabindex to images");
+
+    let images = document.querySelectorAll(".preview");
+
+    for (let i = 0; i < images.length; i++) {
+        images[i].setAttribute("tabindex", "0");
+    }
+}
+
+window.onload = addTabFocus;
