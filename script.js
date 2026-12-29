@@ -13,6 +13,7 @@ function upDate(previewPic) {
 }
 
 function unDo() {
+    console.log("unDo function called");
 
     document.getElementById("image").style.backgroundImage = "url('')";
 
